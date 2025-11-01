@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Local Mailbox</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Messages</h1>
+        <table class="mail-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>File</th>
+                    <th>From</th>
+                    <th>To</th>
+                    <th>Time</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for rid, fname, sender, recipients, tstr in rows %}
+                <tr>
+                    <td>{{ rid }}</td>
+                    <td><a href="/msg/{{ fname }}">{{ fname }}</a></td>
+                    <td>{{ sender }}</td>
+                    <td>{{ recipients }}</td>
+                    <td>{{ tstr }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+        <p>Received files are stored in the <code>mailbox/</code> directory on disk.</p>
+    </div>
+</body>
+</html>
