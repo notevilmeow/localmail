@@ -6,10 +6,15 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
+    <div class="header-bar">
+        <a href="/" class="back-link">&#8592; Inbox</a>
+        <span class="header-title">Viewing Message</span>
+    </div>
     <div class="container">
-        <h1>{{ name }}</h1>
+        <div class="mail-meta">
+            <span class="mail-label">File:</span> <span class="mail-value">{{ name }}</span>
+        </div>
         <pre class="mail-content">{{ body }}</pre>
-        <p><a href="/">Back</a></p>
     </div>
 </body>
 </html>

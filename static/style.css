@@ -1,3 +1,48 @@
+/* Header bar for message view */
+.header-bar {
+    background: #1976d2;
+    color: #fff;
+    padding: 12px 0;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+    font-size: 1.1rem;
+    margin-bottom: 0;
+}
+.header-bar .back-link {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    margin-left: 32px;
+    margin-right: 24px;
+    font-size: 1.05em;
+}
+.header-bar .back-link:hover {
+    text-decoration: underline;
+}
+.header-bar .header-title {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+
+/* Mail meta info */
+.mail-meta {
+    margin-bottom: 18px;
+    font-size: 1.02em;
+    color: #444;
+}
+.mail-label {
+    font-weight: 500;
+    color: #1976d2;
+}
+.mail-value {
+    font-family: 'Fira Mono', 'Consolas', monospace;
+    background: #eaeaea;
+    border-radius: 3px;
+    padding: 2px 6px;
+    font-size: 0.98em;
+}
 body {
     background: #f7f7fa;
     font-family: 'Segoe UI', Arial, sans-serif;
