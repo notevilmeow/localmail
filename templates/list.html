@@ -6,6 +6,9 @@
     <link rel="stylesheet" href="/static/style.css">
 </head>
 <body>
+    <div class="header-bar">
+        <span class="header-title">Inbox</span>
+    </div>
     <div class="container">
         <h1>Messages</h1>
         <table class="mail-table">
@@ -20,9 +23,9 @@
             </thead>
             <tbody>
                 {% for rid, fname, sender, recipients, tstr in rows %}
-                <tr>
+                <tr class="{% if loop.index0 == 0 %}newest-row{% endif %}">
                     <td>{{ rid }}</td>
-                    <td><a href="/msg/{{ fname }}">{{ fname }}</a></td>
+                    <td><a href="/msg/{{ fname }}" class="msg-link">{{ fname }}</a></td>
                     <td>{{ sender }}</td>
                     <td>{{ recipients }}</td>
                     <td>{{ tstr }}</td>
@@ -30,7 +33,7 @@
                 {% endfor %}
             </tbody>
         </table>
-        <p>Received files are stored in the <code>mailbox/</code> directory on disk.</p>
+        <p class="mailbox-hint">Received files are stored in the <code>mailbox/</code> directory on disk.</p>
     </div>
 </body>
 </html>

@@ -1,3 +1,21 @@
+/* Highlight newest message row */
+.newest-row {
+    background: #e3f2fd !important;
+    font-weight: 500;
+}
+.msg-link {
+    font-weight: 500;
+    color: #1565c0;
+}
+.msg-link:hover {
+    color: #1976d2;
+    text-decoration: underline;
+}
+.mailbox-hint {
+    color: #888;
+    font-size: 0.98em;
+    margin-top: 10px;
+}
 /* Header bar for message view */
 .header-bar {
     background: #1976d2;
