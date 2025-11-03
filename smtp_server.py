@@ -52,7 +52,7 @@ class SMTPServer:
                 # strip CRLF
                 cmd = line.rstrip(b'\r\n')
                 if state['in_data']:
-                    # reading DATA until single dot on a line
+                    # reading DATA until single dot on a line, mmm Im working
                     if cmd == b'.':
                         # finish data
                         state['in_data'] = False
