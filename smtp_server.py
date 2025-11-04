@@ -59,7 +59,7 @@ class SMTPServer:
                         await self._store_message(state['sender'], state['recipients'], state['data'])
                         state['data'] = b''
                         await self._send(writer, b'250 OK: message accepted')
-                        # reset envelope for convenience
+                        # reset envelope for convenience, WOOORKK
                         state['sender'] = None
                         state['recipients'] = []
                     else:
