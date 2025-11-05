@@ -52,14 +52,14 @@ class SMTPServer:
                 # strip CRLF
                 cmd = line.rstrip(b'\r\n')
                 if state['in_data']:
-                    # reading DATA until single dot on a line, mmm Im working
+                    # reading DATA until single dot on a line, hello
                     if cmd == b'.':
                         # finish data
                         state['in_data'] = False
                         await self._store_message(state['sender'], state['recipients'], state['data'])
                         state['data'] = b''
                         await self._send(writer, b'250 OK: message accepted')
-                        # reset envelope for convenience, WOOORKK
+                        # reset envelope for convenience
                         state['sender'] = None
                         state['recipients'] = []
                     else:
