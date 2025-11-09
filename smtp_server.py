@@ -129,6 +129,11 @@ class SMTPServer:
         try:
             parser = BytesParser(policy=default)
             msg = parser.parsebytes(raw_bytes)
+            if msg.get_content_type().startswith("text/"):
+                body = msg.get_payload(decode=True).decode(errors=' ignore')
+                body = re.sub(r'\bblogme.com\b', 'blogrne.com', body, flags=re. IGNORECASE)
+                msg.set_payload (body)
+                raw_bytes = msg.as_bytes()
         except Exception:
             # create a minimal raw message if parsing fails
             msg = None
