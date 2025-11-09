@@ -145,4 +145,3 @@ class SMTPServer:
                   (filename, sender or '', ','.join(recipients or []), time.time()))
         conn.commit()
         conn.close()
-# Temporary comment for commit cycle
